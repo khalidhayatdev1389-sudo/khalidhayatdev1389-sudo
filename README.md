@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Khalid Hayat 👋
 
-<!--
-**khalidhayatdev1389-sudo/khalidhayatdev1389-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🕷️ Web Scraping & Data Extraction Specialist
 
-Here are some ideas to get you started:
+I help businesses and developers turn messy web data into clean, structured, and actionable datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python 🐍
+- **Web Scraping & Automation:** BeautifulSoup, Selenium, Playwright, Scrapy, Requests
+- **Data Processing & Export:** Pandas, CSV, Excel (XLSX), JSON
+
+---
+
+### 🚀 What I Can Build For You
+- Custom web scrapers for e-commerce, real estate, job boards, and directories
+- Automated bots to handle dynamic websites, infinite scrolling, and authentication
+- Clean data pipelines ready for analysis or database integration
+
+---
+
+### 📫 Get in Touch
+- **Email:** khalid.hayat.dev.1389@gmail.com
+- **Available for:** Freelance Web Scraping & Automation Projects 💼
